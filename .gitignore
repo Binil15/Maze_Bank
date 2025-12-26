@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+maze_bank_backend/node_modules/
+
+# Environment files
+.env
+frontend/.env
+maze_bank_backend/.env
+
+# Build outputs
+build/
+dist/
+
+# Logs
+*.log
+logs/
+
+# OS junk files
+.DS_Store
+Thumbs.db

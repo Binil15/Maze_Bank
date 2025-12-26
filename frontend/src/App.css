@@ -1,0 +1,712 @@
+/* --- Global Styles --- */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+    color: #cc1222;
+}
+
+/* --- Login/Register Page Container --- */
+.auth-page-container {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    color: #fff;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.8)), 
+                url('/background.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* --- Shared Header (Top Left) --- */
+.auth-header {
+    position: absolute;
+    top: 60px;
+    left: 60px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 10;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+}
+
+.bank-name {
+    display: flex;
+    align-items: baseline;
+    color: #fff;
+}
+
+.maze {
+    font-family: 'VALORANT', sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.bank {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 45px;
+    margin-left: 5px;
+}
+
+/* --- Login Form Container --- */
+.form-container {
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 15px;
+    color: #fff;
+    background: linear-gradient(145deg, rgba(30, 30, 30, 0.7), rgba(0, 0, 0, 0.5));
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.form-container h2 {
+    margin-top: 0;
+    text-align: center;
+    color: #E63946;
+}
+
+.form-container div {
+    margin-bottom: 15px;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box; 
+    border: 1px solid #fff;
+    border-radius: 4px;
+    background: transparent;
+    color: #fff;
+    font-size: 16px;
+}
+
+.form-container input::placeholder {
+    color: #ccc;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #cc1222;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.form-container button:hover {
+    background-color: #e63946;
+}
+
+.form-container p {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.form-container a {
+    color: #fff;
+    font-weight: bold;
+}
+
+
+/* =====================================================
+======= NEW DASHBOARD STYLES START HERE =============
+=====================================================
+*/
+
+.dashboard-page {
+    /* 1. Add new background */
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.9)),
+                url('/background2.jpg') no-repeat center center/cover;
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    color: #fff; /* Default text color for this page */
+    position: relative;
+    padding-bottom: 30px; /* Add padding at the bottom */
+}
+
+/* 2. Style new top-right user info */
+.dashboard-user-info {
+    position: absolute;
+    top: 60px;
+    right: 60px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 1.1em;
+    color: #fff;
+    z-index: 10;
+}
+
+.logout-button {
+    padding: 8px 15px;
+    background-color: #cc1222;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.logout-button:hover {
+    background-color: #e63946;
+}
+
+.dashboard-content {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 30px;
+    
+    /* 3. Add padding to clear the new headers */
+    padding: 150px 30px 30px 30px; 
+    
+    max-width: 1200px;
+    margin: 0 auto; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 4. Restyle components to be "glassy" */
+.component-container {
+    flex: 1; 
+    min-width: 350px; 
+    background: rgba(0, 0, 0, 0.4); /* Dark semi-transparent */
+    backdrop-filter: blur(10px); /* Frosted glass */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    color: #fff; /* White text for components */
+    padding: 25px;
+    border-radius: 15px; /* Match login box */
+    text-align: left;
+}
+
+.component-container h3 {
+    margin-top: 0;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3); /* Lighter border */
+    padding-bottom: 10px;
+    color: #fff; /* White header */
+}
+
+/* --- Error and Success Messages --- */
+.message {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.message.error {
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+
+.message.success {
+    color: #155724;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+}
+
+/* --- Account List Styling --- */
+.account-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.account-item {
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Lighter border */
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background-color: rgba(255, 255, 255, 0.1); /* Slightly lighter background */
+    box-shadow: none; /* Remove old shadow */
+}
+
+.account-item .balance {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #4CAF50; /* Keep a bright green */
+    margin-top: 10px;
+}
+
+/* Transaction History Styles */
+.account-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.account-item-header p {
+  margin: 5px 0 0 0;
+  color: #eee; /* Lighter sub-text */
+}
+
+.history-button {
+  padding: 5px 10px;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9em;
+  flex-shrink: 0;
+}
+
+.history-button:hover {
+  background-color: #5a6268;
+}
+
+.transaction-history {
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 15px;
+}
+
+.transaction-history h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.transaction-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.transaction-item:last-child {
+  border-bottom: none;
+}
+
+.tx-left {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.tx-left strong {
+  font-size: 1.1em;
+}
+
+.tx-left span {
+  font-size: 0.9em;
+  color: #ddd;
+  margin-top: 2px;
+}
+
+.tx-right {
+  font-size: 0.9em;
+  color: #ddd;
+}
+
+/* Dashboard Transfer Form Styles */
+.component-container .form-container {
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    color: #fff; /* Reset color for dashboard */
+}
+
+.component-container .form-container input,
+.component-container .form-container select {
+    background: transparent;
+    border: 1px solid #ccc;
+    color: #fff; /* White input text */
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+.component-container .form-container input::placeholder {
+    color: #ccc;
+}
+
+.component-container .form-container label {
+    color: #fff;
+}
+
+.component-container .form-container button {
+    border-radius: 4px; /* Flatter button for dashboard */
+}
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.action-button {
+    padding: 15px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #fff;
+    background-color: #cc1222;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.action-button:hover {
+    background-color: #e63946;
+}
+
+/* --- Loans Page "Back" Button --- */
+.back-button {
+    padding: 8px 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.back-button:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+.loan-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.loan-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.loan-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.loan-info strong {
+    font-size: 1.1em;
+}
+
+.loan-info .loan-amount {
+    font-size: 0.9em;
+    color: #ddd;
+    margin-top: 4px;
+}
+
+.loan-status {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.loan-date {
+    font-size: 0.8em;
+    color: #ccc;
+    margin-top: 5px;
+}
+
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #fff;
+}
+
+.status-badge.status-pending {
+    background-color: #f39c12; /* Yellow */
+}
+.status-badge.status-approved {
+    background-color: #27ae60; /* Green */
+}
+.status-badge.status-rejected {
+    background-color: #c0392b; /* Red */
+}
+
+/* --- Dashboard Actions Component --- */
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.action-button {
+    padding: 15px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #fff;
+    background-color: #cc1222;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.action-button:hover {
+    background-color: #e63946;
+}
+
+/* --- Loans Page "Back" Button --- */
+.back-button {
+    padding: 8px 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.back-button:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+/* ... (end of your existing App.css) ... */
+
+/* ... (end of your existing App.css) ... */
+
+/* --- New Loan Page Grid Layout --- */
+.loan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 30px;
+    width: 100%;
+    /* This makes it span the full width of the content area */
+    flex-basis: 100%; 
+}
+
+.loan-card {
+    background: rgba(0, 0, 0, 0.5); /* Dark semi-transparent */
+    backdrop-filter: blur(10px); /* Frosted glass */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    color: #fff; /* White text */
+    padding: 25px;
+    border-radius: 15px; 
+}
+
+.loan-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+    color: #E63946; /* Red Accent */
+    text-align: center;
+}
+
+.loan-card > p {
+    text-align: center;
+    margin: -5px 0 15px 0;
+    opacity: 0.8;
+}
+
+.loan-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    opacity: 0.9;
+}
+
+.loan-form input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: transparent;
+    color: #fff;
+    font-size: 1em;
+}
+
+/* --- Calculation Results --- */
+.calc-results {
+    margin-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 15px;
+}
+
+.calc-results p {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+    font-size: 0.95em;
+}
+
+.calc-results p span {
+    font-weight: bold;
+    font-size: 1.05em;
+    color: #4CAF50; /* Green for calculated values */
+}
+
+/* --- Loan Buttons --- */
+.loan-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.loan-buttons button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.loan-buttons button.apply {
+    background-color: #cc1222;
+    color: white;
+}
+.loan-buttons button.apply:hover {
+    background-color: #e63946;
+}
+
+.loan-buttons button:not(.apply) {
+    background-color: #6c757d;
+    color: white;
+}
+.loan-buttons button:not(.apply):hover {
+    background-color: #5a6268;
+}
+
+/* --- Utility Classes --- */
+.full-width {
+    flex-basis: 100%;
+    width: 100%;
+}
+
+.message.full-width {
+    text-align: center;
+    font-size: 1.1em;
+}
+.loan-option-box span {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+/* Gradients */
+.box-personal {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+}
+.box-auto {
+    background: linear-gradient(135deg, #17a2b8, #0f6674);
+}
+.box-home {
+    background: linear-gradient(135deg, #28a745, #19692c);
+}
+/* ... (end of your existing App.css) ... */
+
+/* --- New "My Loans" Table Styling --- */
+.table-container {
+    width: 100%;
+    overflow-x: auto; /* Allows table to be scrolled horizontally on small screens */
+}
+
+.table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #fff;
+    text-align: left;
+}
+
+.table-container th,
+.table-container td {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    white-space: nowrap; /* Prevents text from wrapping */
+}
+
+.table-container th {
+    background-color: rgba(255, 255, 255, 0.1);
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+.table-container tbody tr:last-child td {
+    border-bottom: none;
+}
+/* --- New "My Loans" Table Styling --- */
+.table-container {
+    width: 100%;
+    max-height: 50vh; /* Make table scrollable vertically */
+    overflow-y: auto;
+    overflow-x: auto; 
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+}
+
+.table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #fff;
+    text-align: left;
+}
+
+.table-container th,
+.table-container td {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    white-space: nowrap; /* Prevents text from wrapping */
+}
+
+.table-container th {
+    background-color: rgba(255, 255, 255, 0.1);
+    font-size: 0.9em;
+    text-transform: uppercase;
+    position: sticky; /* Make header stay on top when scrolling */
+    top: 0;
+}
+
+.table-container tbody tr:last-child td {
+    border-bottom: none;
+}
